@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 300px;
+  padding: 10px;
+  margin: 0;
+  background: linear-gradient(135deg, #0a0f24, #111b36);
+  color: #c0d4ff;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  max-width: 350px;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 120, 255, 0.2);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 120, 255, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #66b3ff;
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #66b3ff40;
+  background: #0c1328;
+  color: #c0d4ff;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #7fbfff80;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.15s ease;
+  box-sizing: border-box;
+}
+
+#checkBtn {
+  background: linear-gradient(135deg, #4a90e2, #1c6cd6);
+  color: #f0f8ff;
+}
+
+#checkBtn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 6px #4a90e2;
+}
+
+.toggle-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #2a2a3a, #1c1c2b);
+  color: #66b3ff;
+  transition: 0.2s;
+}
+
+.toggle-btn.on {
+  background: linear-gradient(135deg, #4a90e2, #1c6cd6);
+  color: #f0f8ff;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 6px #4a90e2a0;
+}
+
+#result {
+  margin-top: 20px;
+  padding: 15px; 
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  min-height: 60px;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(0,0,0,0.05);
+  color: #c0d4ff;
+  word-wrap: break-word;
+}
